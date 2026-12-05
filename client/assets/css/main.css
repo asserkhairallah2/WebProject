@@ -1225,8 +1225,9 @@ input[type='radio'] {
   border-radius: 50%;
   background: var(--color-tint);
   color: var(--color-primary);
-  display: grid;
-  place-items: center;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   flex-shrink: 0;
 }
 
@@ -1989,7 +1990,7 @@ input[type='radio'] {
   border-radius: var(--radius-lg);
   padding: 16px 18px;
   display: flex;
-  align-items: flex-start;
+  align-items: center;
   justify-content: space-between;
   gap: 12px;
 }
@@ -2002,11 +2003,18 @@ input[type='radio'] {
   border-color: color-mix(in srgb, var(--color-danger) 45%, var(--color-border));
 }
 
-.stat-card span {
+.stat-card > div > span {
   display: block;
   font-size: 0.86rem;
   font-weight: 600;
   color: var(--color-text-muted);
+}
+
+.stat-card .tile-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-primary);
 }
 
 .stat-card strong {

@@ -2,9 +2,7 @@ const STORAGE_KEY = 'nook-theme';
 const listeners = new Set();
 
 export function getTheme() {
-  const saved = localStorage.getItem(STORAGE_KEY);
-  if (saved === 'dark' || saved === 'light') return saved;
-  return window.matchMedia?.('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  return localStorage.getItem(STORAGE_KEY) === 'dark' ? 'dark' : 'light';
 }
 
 export function applyTheme(theme = getTheme()) {
